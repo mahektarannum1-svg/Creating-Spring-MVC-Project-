@@ -1,4 +1,4 @@
-package com.example.mvcwebdemo.controller;
+package com.example.demospring_mvc ;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -16,5 +16,9 @@ public class MvcwebdemoController {
     @GetMapping("/registration")
     public String registration() {
         return "registration";
+    }
+     @GetMapping("/contactus")
+    public String contactUs() {
+        return "contactus"; // corresponds to contactus.html
     }
 }
